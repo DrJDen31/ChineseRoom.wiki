@@ -6,5 +6,5 @@ Started in the Summer of 2023, for the COGS-4960 Extended Cognition at the Renss
 
 Further Reading
 * [What is the Chinese Room thought experiment?](https://github.com/DrJDen31/ChineseRoom/wiki/Chinese-Room-Thought-Experiment)
-* Who made this project?
+* [Who made this project?](https://github.com/DrJDen31/ChineseRoom/wiki/Contributors)
 * How can I help?
