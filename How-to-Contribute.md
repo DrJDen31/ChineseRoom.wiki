@@ -1,0 +1,2 @@
+# How to Contribute
+This is a public repository! So you can clone it and make a branch and get working as long as the computer has Unreal Engine set up on it ([See README for more details](https://github.com/DrJDen31/ChineseRoom#readme)). Our team uses a Google Drive to document our progress and share all of the information we have. You can view the Google Drive [here](https://drive.google.com/drive/folders/1F4yjDhVe3b4wBdFV5g58TJGM00caSmqd?usp=sharing) and contact us if you're on the team of the continued Extended Cognition project and would like edit access.
