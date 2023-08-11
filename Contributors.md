@@ -1,5 +1,5 @@
 # Our Team
-**Jaden Tompkins** -
+**Jaden Tompkins** - a CS/CSE dual major of the Class of 2025 who's passionate about coding, game design, and solving problems.
 
 **Xenia Khusid** - a CS major Class of '25, who's always happy to research and make up overcomplicated ciphers for new game levels.
 
