@@ -5,4 +5,4 @@
 
 **Ngawang Ghongwatsang** -
 
-And of course, huge thanks to our wonderful professor **Bram Van Heuveln** who put this project together and made this collaboration possible!
+And of course, huge thanks to our wonderful professor **Dr. Bram van Heuveln** who put this project together and made this collaboration possible!
